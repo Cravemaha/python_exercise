@@ -1,0 +1,58 @@
+# x = 0
+# while x < 10:
+# print("happy bunny")
+# x+=1
+# x = 0
+# while x < 10:
+#     print("happy bunny")
+#     x+=1
+    
+# x = 0
+# while x < 100:
+#     print('happy bunny')
+#     x+=1
+
+#If
+a = 54
+b = 200
+if b > a:
+  print("b is greater than a")
+
+#elif
+a = 33
+b = 33
+if b > a:
+  print("b is greater than a")
+elif a == b:
+  print("a and b are equal")
+
+
+#else
+a = 400
+b = 360
+if b > a:
+  print("b is greater than a")
+elif a == b:
+  print("a and b are equal")
+else:
+  print("a is greater than b")
+
+#and
+a = 300
+b = 66
+c = 480
+if a > b and c > a:
+  print("Both conditions are True")
+
+#or
+a = 200
+b = 33
+c = 500
+if a > b or a > c:
+  print("At least one of the conditions is True")
+
+#if not
+a = 33
+b = 200
+if not a > b:
+  print("a is NOT greater than b")
