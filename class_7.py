@@ -23,11 +23,3 @@
 # while i < len(this_list):
 #   print(this_list[i])
 #   i = i + 1
-
-echo "# python_exercise" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/Cravemaha/python_exercise.git
-git push -u origin main
